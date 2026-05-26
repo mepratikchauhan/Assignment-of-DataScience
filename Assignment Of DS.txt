@@ -1,0 +1,176 @@
+---------- Module 1: Introduction to Data Science ----------
+
+Q.1 Report on the Evolution of DataScience
+Ans. : Data Science has developed over time as data and technology improved.
+
+       	Before 2000: People used basic statistics and tools like Microsoft Excel to analyze small data.
+       	2000–2010: With the growth of the internet, data increased and techniques like data mining and SQL were used.
+       	2010–2020: Data Science became popular with tools like Python and big data technologies like Apache Hadoop.
+       	Present: Advanced technologies like AI and machine learning are used, along with cloud platforms like Amazon Web Services.
+
+Q.2 Presentation: Applications of Data Science in Various Industries
+Ans. : What is Data Science?
+       	It means using data to get useful information
+       	Tools: Python, SQL
+
+       Healthcare
+       	Disease prediction
+	Better treatment
+
+       Finance
+    	Fraud detection
+	Risk analysis
+       
+       E-commerce
+	Product recommendations
+	Customer analysis
+
+       Transportation
+	Traffic prediction
+	Route planning
+  
+       Entertainment
+	Movie suggestions
+
+       Used in many industries
+
+Q.3 Essay: How Generative AI is Transforming DataScience
+Ans. : Generative AI is technology that can create content like text, images, and code. Tools like ChatGPT help data scientists work faster.
+It helps in generating data, analyzing data, and writing code automatically. This saves time and improves efficiency.
+Generative AI also helps in making reports and understanding data easily. However, it should be used carefully because of privacy and accuracy issues.
+
+Q.4 Task1: CaseStudy Analysis on Data-Driven Decision-making ● Research a company (e.g.,Netflix, Amazon) and analyze how they use data for decisionmaking. ● Identify the problem ,data collected, techniques used, and impact on business. · Deliverable : A report with insights and a possible presentation.
+
+Ans.:  Case Study: Data-Driven Decision Making by Netflix
+ 	1. Problem
+	How to keep users engaged
+	How to recommend the right movies/shows
+	Reduce user cancellation (churn)
+
+ 	2. Data Collected
+	User watch history
+	Search history
+	Ratings and likes
+	Time spent on content
+
+	3. Techniques Used
+	Recommendation systems
+	Machine Learning algorithms
+	Data analysis using tools like Python
+
+	4. Impact on Business
+	Personalized recommendations
+	Increased user engagement
+	More subscriptions and revenue 
+
+Conclusion is : Netflix uses data effectively to understand user behavior and make better decisions, which helps the company grow.
+
+	Short Presentation Points (5 Slides)
+	Slide 1: Title
+
+	Case Study: Netflix
+ 	Slide 2: Problem
+
+	User engagement & retention
+	Slide 3: Data
+	
+	User activity data
+	Slide 4: Techniques
+
+	Machine Learning & recommendations
+	Slide 5: Impact
+
+Q.5 Task2:Identifying Real-World DataScience Problems 
+● Choose an industry (Healthcare, Finance, E-commerce, etc.).
+● List five potential problems where data science can provide solutions 
+● Deliverable: A document explaining each problem and possible data-driven solutions
+
+Ans. : Task 2: Identifying Real-World Data Science Problems & Solutions
+	
+	1.Healthcare
+	a. Disease Prediction
+    	 Use patient data to predict diseases
+
+	b. Medical Diagnosis
+	 Use AI to detect diseases from reports/images
+
+	c. Patient Management
+	 Analyze data to improve treatment
+
+	d. Drug Discovery
+	 Use data to find new medicines faster
+
+	e. Hospital Resource Planning
+	 Predict patient flow and manage beds/staff
+
+
+	2.Finance
+	a. Fraud Detection
+	 Detect unusual transactions
+	
+	b. Credit Risk
+	 Check if customer can repay loan
+
+	c. Stock Prediction
+	 Analyze market trends
+
+	d. Customer Segmentation
+	 Group customers for better services
+	
+	e. Investment Decisions
+	 Use data to reduce risk
+
+
+	3. E-commerce
+	a. Product Recommendation
+	 Suggest items (like Amazon)
+
+ 	b. Customer Churn
+	 Predict customers leaving
+
+	c. Demand Forecasting
+	 Predict product sales
+
+	d. Fraud Detection
+	 Identify fake orders
+
+	e. Pricing Optimization
+	 Set best price
+
+
+---------- Module2: Introduction to Python ----------
+
+Q.1 . Explain Python’s Role in Data Science
+Ans. : Python is one of the most popular languages in Data Science.
+
+	-> It is easy to learn and use
+	-> Helps in data analysis and processing
+	-> Has powerful libraries like NumPy, Pandas, Matplotlib
+	-> Used for machine learning and AI models
+	-> Helps in data visualization and reporting
+
+Q.2 Presentation: Object-Oriented Programming (OOP) Concepts in Python
+Ans. : Object-Oriented Programming (OOP) in Python
+	
+	A. What is OOP?
+	- A way to write code using classes and objects
+
+	B. Class & Object
+	- Class = blueprint
+	- Object = real example
+	
+ 	C. Encapsulation
+	- Hides data inside a class
+	
+	D. Inheritance
+	- One class uses another class features
+ 	
+	E. Polymorphism
+	- Same method, different behavior
+
+	F. Abstraction
+	- Shows only important details
+
+in nutshell OOP makes code easy, reusable, and organized.
+
+ 
